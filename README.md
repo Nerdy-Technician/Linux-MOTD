@@ -1,5 +1,9 @@
 # Linux-MOTD
 
+<p align="center">
+  <a href="https://discord.gg/FhwKMgupxB"><img src="https://raw.githubusercontent.com/Nerdy-Technician/NerdyStore/main/.github/discord-button.svg" alt="Join the Discord" height="56"></a>
+</p>
+
 🌟 This repository contains a simple Message of the Day (MOTD) for Ubuntu/Debian systems. 🌟
 
 ## Motivation
